@@ -7,3 +7,5 @@ xgboost
 dagshub
 mlflow
 ipykernel
+seaborn
+plotly
