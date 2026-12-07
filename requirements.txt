@@ -9,3 +9,4 @@ mlflow
 ipykernel
 seaborn
 plotly
+kaleido
