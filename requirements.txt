@@ -10,3 +10,7 @@ ipykernel
 seaborn
 plotly
 kaleido
+xgboost
+dagshub
+mlflow
+shap
