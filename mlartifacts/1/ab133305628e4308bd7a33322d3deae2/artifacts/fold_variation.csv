@@ -1,0 +1,4 @@
+model,f1_macro_mean,f1_macro_sd,log_loss_mean,log_loss_sd
+logistic_regression,0.636,0.013,0.79,0.012
+random_forest,0.643,0.008,0.798,0.011
+xgboost,0.65,0.009,0.781,0.012

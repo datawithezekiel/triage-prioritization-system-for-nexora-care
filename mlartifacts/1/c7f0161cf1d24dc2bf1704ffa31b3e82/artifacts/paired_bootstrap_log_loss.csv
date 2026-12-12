@@ -1,0 +1,4 @@
+comparison,mean_log_loss_diff,ci_low,ci_high,verdict
+xgboost vs logistic_regression,-0.0096,-0.0143,-0.005,xgboost better
+xgboost vs random_forest,-0.017,-0.0206,-0.0137,xgboost better
+random_forest vs logistic_regression,0.0074,0.0026,0.0122,logistic_regression better

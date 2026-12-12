@@ -8,6 +8,7 @@ __pycache__/
 
 # environment
 nexora_env/
+notebooks/new-modelling.ipynb
 
 # Distribution / packaging
 .Python
