@@ -9,6 +9,10 @@ __pycache__/
 # environment
 nexora_env/
 notebooks/new-modelling.ipynb
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
 
 # Distribution / packaging
 .Python
